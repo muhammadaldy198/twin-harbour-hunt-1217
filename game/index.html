@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Harbour Hunt — Spot the Difference</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header id="hud">
+  <div id="brand">🔎 Twin Harbour Hunt</div>
+  <div id="sceneName">Harbour Dawn</div>
+  <div id="remainingBox"><span id="remainingCount">12</span> differences remain</div>
+  <div id="foundBox">Found <span id="foundCount">0</span>/12</div>
+  <div id="timerBox">⏱ <span id="timer">02:00</span></div>
+  <div id="scoreBox">Score <span id="score">0</span></div>
+  <button id="hintBtn" type="button">Hint (H)</button>
+  <button id="nextBtn" type="button">Next scene (N)</button>
+  <button id="restartBtn" type="button">Restart (R)</button>
+</header>
+<main id="boards">
+  <figure>
+    <canvas id="leftBoard" width="600" height="560"></canvas>
+    <figcaption>Original</figcaption>
+  </figure>
+  <figure>
+    <canvas id="rightBoard" width="600" height="560"></canvas>
+    <figcaption>Find the differences — click either picture</figcaption>
+  </figure>
+</main>
+<p id="message">Twelve differences hide in each scene. Found ones get a gold ring on both pictures.</p>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
